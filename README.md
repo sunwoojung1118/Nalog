@@ -36,3 +36,9 @@ Nalog_iosApp
 - **Database** — `profiles`, `follows`, and `week_published` tables. `(user_id, year, week_number)` is the natural key for a week, so saving a draft is one idempotent upsert. A Postgres trigger creates a profile row on sign-up, and all tables are protected by Row Level Security.
 
 Supabase credentials live in a gitignored `Config.swift` (see `Config.template`) and never touch version control.
+
+## Repository layout
+
+- `Nalog ios/` — the SwiftUI app (active)
+- `supabase/migrations/` — database schema
+- `legacy-web/` — the earlier Expo web version, archived for reference

@@ -149,3 +149,12 @@ Avoid these patterns to prevent real iOS-only API errors:
 - Use `Color.white`, `Color.primary`, `Color.secondary` in ternary `foregroundStyle` — bare `.white` / `.primary` resolve to `HierarchicalShapeStyle` and cause build errors in ternary expressions
 
 **Vocabulary:** the app uses **"aspire"** everywhere, not "goal".
+
+---
+
+## Repository layout
+
+- `Nalog ios/` — the active SwiftUI app (this is Nalog).
+- `supabase/migrations/` — the live schema the iOS app uses (exported from the Supabase project). Add new schema changes here.
+- `legacy-web/` — archived Expo web app that used to live at the root of this repo. Reference only; don't edit or build it.
+  Its `supabase/migrations` describe the old web schema and must not be run against the production project.
