@@ -1,0 +1,8 @@
+import Foundation
+
+// Copy this file to Config.swift and fill in your Supabase credentials.
+// Config.swift is gitignored and must never be committed.
+enum Config {
+    static let supabaseURL  = URL(string: "https://YOUR_PROJECT_REF.supabase.co")!
+    static let supabaseAnonKey = "YOUR_SUPABASE_ANON_KEY"
+}
